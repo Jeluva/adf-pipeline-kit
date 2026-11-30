@@ -1,0 +1,4 @@
+{"name": "pl_copy_ventas", "source_dataset": "ds_sql_ventas", "sink_dataset": "ds_lake_parquet",
+ "format": "parquet", "retry": 2, "sequential": false,
+ "tables": [{"schema": "dbo", "name": "Clientes"}, {"schema": "dbo", "name": "Pedidos"},
+            {"schema": "ref", "name": "Paises"}]}

@@ -1,0 +1,6 @@
+{"name": "pl_roto", "properties": {"activities": [
+ {"name": "A", "type": "Copy", "dependsOn": [{"activity": "B", "dependencyConditions": ["Succeeded"]}],
+  "policy": {"retry": 0}, "typeProperties": {"source": {}}},
+ {"name": "B", "type": "Copy", "dependsOn": [{"activity": "A", "dependencyConditions": ["Succeeded"]}],
+  "typeProperties": {"source": {}}},
+ {"name": "C", "type": "Wait", "dependsOn": [{"activity": "Z", "dependencyConditions": ["Succeeded"]}]}]}}
